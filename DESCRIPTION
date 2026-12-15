@@ -1,0 +1,24 @@
+Package: alsjoint
+Title: Joint Models for Functional Decline and Death in Clinical Trials
+Version: 0.1.0
+Authors@R: person("Can", "Zhang", email = "zhan8639@umn.edu", role = c("aut", "cre"))
+Description: Simulation of two-arm trials in which a longitudinal score such
+    as the ALSFRS-R declines linearly and the hazard of death depends on the
+    current true score, a shared random effects joint model fitted by maximum
+    likelihood (closed-form cumulative hazard, Gauss-Hermite quadrature
+    centered at the longitudinal posterior), and the combined assessment of
+    function and survival (CAFS) rank test.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports:
+    nlme,
+    statmod,
+    stats
+Suggests:
+    mmrm,
+    survival,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1

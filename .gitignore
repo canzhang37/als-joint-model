@@ -1,0 +1,8 @@
+notes/
+.Rhistory
+.RData
+.Rproj.user/
+*.Rcheck/
+*.tar.gz
+results/raw/
+results/*_log.txt
